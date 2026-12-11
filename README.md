@@ -14,5 +14,6 @@ Python, Jupyter Notebook, K-Means clustering
 
 ## Files
 
-- The notebook is the full analysis
+- `TripAdvisor_KMeans_Recommendation.ipynb` is the full analysis
+- `requirements.txt` lists the libraries needed to rerun it
 - `tripadvisor_review.csv` is the dataset
